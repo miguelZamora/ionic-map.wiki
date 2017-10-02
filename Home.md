@@ -10,3 +10,4 @@ para las versiones nuevas basadas en ts desde por lo menos desde node 3.6 este s
 - tabs 
 - etc.
 
+Una vez creada la aplicaion base vamos a 
